@@ -1,6 +1,8 @@
 # ClienteValidacion - API REST Profesional
 
-API REST de gestion de usuarios construida con FastAPI, arquitectura limpia y Domain-Driven Design simplificado.
+ClienteValidacion is a user management REST API built with FastAPI, clean architecture and async SQLAlchemy + Alembic.
+It covers registration, JWT authentication, soft delete and rate limiting, with 77 tests passing.
+Run it locally with Docker or `uvicorn` — see Installation below.
 
 [![Tests](https://img.shields.io/badge/tests-77%20passed-brightgreen?style=flat-square&logo=pytest)](https://github.com/alej-developer/clientevalidacion)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue?style=flat-square&logo=python)](https://www.python.org)
